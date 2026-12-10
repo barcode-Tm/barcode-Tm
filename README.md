@@ -1,10 +1,14 @@
+<div align="left">
+
+[فارسی](#فارسی) • [English](#english) • [Русский](#русский) • [中文](#中文)
+
+</div>
+
 <div align="center">
 
 <img src="assets/barcode-profile.png" width="340" alt="BarcodeTm Profile" />
 
 # BarcodeTm | تیم تخصصی بارکد
-
-[فارسی](#فارسی) • [English](#english) • [Русский](#русский) • [中文](#中文)
 
 <a href="https://t.me/Barcode_Tm"><img src="https://img.shields.io/badge/TELEGRAM_CHANNEL-2AABEE?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Channel" /></a>
 <a href="https://t.me/joinchat/p4Q9Coi2iMM2ZmU0"><img src="https://img.shields.io/badge/JOIN_GROUP-0088CC?style=for-the-badge&logo=telegram&logoColor=white" alt="Join Group" /></a>
