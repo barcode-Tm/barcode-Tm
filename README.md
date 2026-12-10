@@ -1,12 +1,8 @@
-<div align="left">
-
-[فارسی](#فارسی) | [English](#english) | [Русский](#русский) | [中文](#中文)
-
-</div>
-
 <div align="center">
 
 <img src="assets/barcode-profile.png" width="340" alt="BarcodeTm Profile" />
+
+[فارسی](#فارسی) | [English](#english) | [Русский](#русский) | [中文](#中文)
 
 # BarcodeTm | تیم تخصصی بارکد
 
