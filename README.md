@@ -15,18 +15,20 @@
 
 ---
 
+<div align="center">
+
 <div dir="rtl">
 
 ## فارسی
 
 **تیم تخصصی بارکد | BarcodeTm**
 
-- **موضوع:** آموزش‌های مجازی و برنامه‌نویسی
-- **هدف ما:** یه چیزی تو مایه‌های کمک :/
+**موضوع:** آموزش‌های مجازی و برنامه‌نویسی<br>
+**هدف ما:** یه چیزی تو مایه‌های کمک :/
 
 ### پروژه‌ها
 
-- **[Barcode VPN](https://github.com/barcode-Tm/BarcodeVPN)** — کلاینت VPN اندروید با پشتیبانی از Xray، sing-box، AmneziaWG/WireGuard، Warp، SSTP و Mieru · رابط کاربری به فارسی، انگلیسی، روسی و چینی
+**[Barcode VPN](https://github.com/barcode-Tm/BarcodeVPN)** — کلاینت VPN اندروید با پشتیبانی از Xray، sing-box، AmneziaWG/WireGuard، Warp، SSTP و Mieru · رابط کاربری به فارسی، انگلیسی، روسی و چینی
 
 چشم‌ها و وقت شما برای ما با ارزش است 🌹
 
@@ -38,12 +40,12 @@
 
 **BarcodeTm Specialized Team**
 
-- **Topic:** Virtual training and programming
-- **Our goal:** Something along the lines of helping :/
+**Topic:** Virtual training and programming<br>
+**Our goal:** Something along the lines of helping :/
 
 ### Projects
 
-- **[Barcode VPN](https://github.com/barcode-Tm/BarcodeVPN)** — Android VPN client supporting Xray, sing-box, AmneziaWG/WireGuard, Warp, SSTP and Mieru · UI in Persian, English, Russian and Chinese
+**[Barcode VPN](https://github.com/barcode-Tm/BarcodeVPN)** — Android VPN client supporting Xray, sing-box, AmneziaWG/WireGuard, Warp, SSTP and Mieru · UI in Persian, English, Russian and Chinese
 
 Your eyes and your time are precious to us 🌹
 
@@ -53,12 +55,12 @@ Your eyes and your time are precious to us 🌹
 
 **Специализированная команда Barcode | BarcodeTm**
 
-- **Тема:** виртуальное обучение и программирование
-- **Наша цель:** что-то вроде помощи :/
+**Тема:** виртуальное обучение и программирование<br>
+**Наша цель:** что-то вроде помощи :/
 
 ### Проекты
 
-- **[Barcode VPN](https://github.com/barcode-Tm/BarcodeVPN)** — VPN-клиент для Android с поддержкой Xray, sing-box, AmneziaWG/WireGuard, Warp, SSTP и Mieru · Интерфейс на персидском, английском, русском и китайском
+**[Barcode VPN](https://github.com/barcode-Tm/BarcodeVPN)** — VPN-клиент для Android с поддержкой Xray, sing-box, AmneziaWG/WireGuard, Warp, SSTP и Mieru · Интерфейс на персидском, английском, русском и китайском
 
 Ваши глаза и ваше время ценны для нас 🌹
 
@@ -68,18 +70,16 @@ Your eyes and your time are precious to us 🌹
 
 **Barcode 专业团队 | BarcodeTm**
 
-- **主题：** 线上教学与编程
-- **我们的目标：** 算是提供一些帮助吧 :/
+**主题：** 线上教学与编程<br>
+**我们的目标：** 算是提供一些帮助吧 :/
 
 ### 项目
 
-- **[Barcode VPN](https://github.com/barcode-Tm/BarcodeVPN)** — Android VPN 客户端，支持 Xray、sing-box、AmneziaWG/WireGuard、Warp、SSTP 和 Mieru · 界面提供波斯语、英语、俄语和中文
+**[Barcode VPN](https://github.com/barcode-Tm/BarcodeVPN)** — Android VPN 客户端，支持 Xray、sing-box、AmneziaWG/WireGuard、Warp、SSTP 和 Mieru · 界面提供波斯语、英语、俄语和中文
 
 您的眼睛和时间对我们来说很宝贵 🌹
 
 ---
-
-<div align="center">
 
 Powered by **Barcode_Tm**
 
